@@ -263,6 +263,13 @@
       "description": "A reference manager and PDF reader built on Darkline, a lightweight Zotero alternative for macOS, Windows and Linux. Each library is a plain folder that Git can diff, with a matching `lanti` CLI for scripts and agents."
     },
     {
+      "name": "Max Reader",
+      "category": "Apps",
+      "subcategory": "Productivity",
+      "url": "https://github.com/jmariasanchez/max-reader",
+      "description": "Native macOS app for reading and listening to local PDFs and EPUBs with offline speech, OCR, audiobook export and no account or server. Version 0.1.0 is a source release for Apple silicon."
+    },
+    {
       "name": "Muninn",
       "category": "Apps",
       "subcategory": "Productivity",
