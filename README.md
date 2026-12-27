@@ -355,6 +355,13 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
+<a href="https://github.com/jmariasanchez/max-reader"><img src="https://github.com/jmariasanchez.png?size=128" width="56" height="56" alt=""></a><br>
+<a href="https://github.com/jmariasanchez/max-reader"><b>Max Reader</b></a><br>
+<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="1 stars"> <b>1</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/max-reader.png?v=019e344eeab7" height="32" alt="Commits per day over the last 28 days"><br>
+<sub>Native macOS app for reading and listening to local PDFs and EPUBs with offline speech, OCR, audiobook export and no account or server. Version 0.1.0 is a source release for Apple silicon.</sub>
+</td>
+<td align="center" valign="top" width="33%">
 <a href="https://github.com/raythurman2386/muninn"><img src="https://github.com/raythurman2386.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/raythurman2386/muninn"><b>Muninn</b></a><br>
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="13 stars"> <b>13</b><br>
@@ -370,6 +377,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>v1.3.0</code> 37d ago</sub><br>
 <sub>A small macOS writing app: select text, click a button, and an OpenAI model tidies it. Installs via Homebrew (cris7ian/tap/polish).</sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/bjarneo/quire/tree/main/desktop"><img src="https://raw.githubusercontent.com/bjarneo/quire/main/assets/brand/mark.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/bjarneo/quire/tree/main/desktop"><b>Quire</b></a><br>
@@ -378,8 +387,6 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>v0.5.9</code> 33d ago</sub><br>
 <sub>A note editor for a plain folder of Markdown files, with a Rune desktop app and an Android app.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/Raghav-Kochhar/rune-decks"><img src="https://github.com/Raghav-Kochhar.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/Raghav-Kochhar/rune-decks"><b>Rune Deck</b></a><br>
@@ -396,6 +403,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>v0.14.0</code> 1d ago</sub><br>
 <sub>A fast, keyboard-first command launcher and overlay for Windows and Linux with a signed plugin marketplace, clipboard history, instant math/unit/color/weather evaluation, file search, emoji and emoticons, and themes.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/lassejlv/runtion"><img src="https://raw.githubusercontent.com/lassejlv/runtion/main/packaging/icon.png" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/lassejlv/runtion"><b>Runtion</b></a><br>
@@ -404,8 +413,6 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>v0.5.1</code> 8d ago</sub><br>
 <sub>A native Notion client in Rust, drawn on the GPU with Rune. One binary for macOS, Windows and Linux.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/JohnDeeZimmermann/rusty-pencil"><img src="https://raw.githubusercontent.com/JohnDeeZimmermann/rusty-pencil/main/assets/icon.svg" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/JohnDeeZimmermann/rusty-pencil"><b>rusty-pencil</b></a><br>
@@ -421,6 +428,8 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>v1.0.0</code> 3d ago</sub><br>
 <sub>A local-first time tracker for freelancers with an interactive timeline, multi-currency earnings, SQLite storage and PDF reports powered by Typst.</sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/duketopceo/WordInk"><img src="https://github.com/duketopceo.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/duketopceo/WordInk"><b>WordInk</b></a><br>
@@ -429,8 +438,6 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <sub><code>desktop-v1.0.3</code> 22d ago</sub><br>
 <sub>AI-powered speech-to-text using Groq&#x27;s API, a Wispr Flow alternative.</sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/0xQuerencia/x"><img src="https://github.com/0xQuerencia.png?size=128" width="56" height="56" alt=""></a><br>
 <a href="https://github.com/0xQuerencia/x"><b>X</b></a><br>
@@ -889,6 +896,21 @@ A curated list of projects built with or for [Rune](https://github.com/anomalyco
 <img src="assets/stars/star-rose.png" height="32" align="middle" alt="18 stars"> <b>18</b><br>
 <img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/runex.png?v=55a668c11d59" height="32" alt="Commits per day over the last 28 days"><br>
 <sub>Node.js and Bun bindings for writing Rune apps in TypeScript, with the same API as the Rust crates.</sub>
+</td>
+</tr>
+</table>
+
+## Tooling
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/fatihuzuntas/unhusk"><img src="https://raw.githubusercontent.com/fatihuzuntas/unhusk/main/docs/assets/logo.png" width="56" height="56" alt=""></a><br>
+<a href="https://github.com/fatihuzuntas/unhusk"><b>unhusk</b></a><br>
+<img src="assets/stars/star-gunmetal.png" height="32" align="middle" alt="2 stars"> <b>2</b><br>
+<img src="https://raw.githubusercontent.com/neiii/awesome-rune/assets/charts/unhusk.png?v=f83f23b7eb5e" height="32" alt="Commits per day over the last 28 days"><br>
+<sub><code>v0.1.0</code> 2d ago</sub><br>
+<sub>Command-line checker for Electron apps ported to Rune: it plays the same steps in both and reports every screen, word and style that differs. It does not translate code.</sub>
 </td>
 </tr>
 </table>
